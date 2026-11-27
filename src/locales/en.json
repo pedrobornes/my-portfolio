@@ -30,7 +30,7 @@
       "year": "2025 - 2026",
       "company": "LFK Global Technology Services",
       "role": "Software Developer (FCT Internship) • Los Palacios y Villafranca (Seville), Spain",
-      "description": "Full Stack development on OptimaxPRO, a cloud ERP for car repair shops, in production with clients. On the backend, <bold>creating new endpoints for REST APIs</bold> with <bold>Java (Spring Boot)</bold> and designing, creating, and modifying tables in a <bold>relational database</bold> using <bold>SQL</bold>. On the frontend, <bold>forms, filtered lists, and client tags</bold> with <bold>Angular</bold>. Used <bold>Azure Storage</bold> for cloud file management and version control with <bold>Git (Sourcetree)</bold>, during a 4-month internship (FCT)."
+      "description": "Development on OptimaxPRO, a cloud ERP in production for car repair shops (<bold>Java/Spring Boot</bold>, <bold>JPA/Hibernate</bold>, <bold>Angular</bold> and <bold>SQL</bold>). Implementation of complete modules, such as <bold>vehicle sales/rental</bold> and <bold>customer tagging</bold> for segmentation and filtering, with their REST endpoints and associated SQL tables. Upload and management of documentation (damage photos and PDFs) in work orders through <bold>Azure Storage</bold>, and responsive Angular views for mobile use in the workshop. Improvement of the real-time operator tracking panel (license plate, task and time) and version control with <bold>Git (Sourcetree)</bold>."
     },
     "dbc": {
       "year": "2023 - 2025",
