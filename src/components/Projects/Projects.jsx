@@ -6,6 +6,25 @@ const bold = <strong />
 
 const PROJECTS = [
   {
+    id: 'loadSet',
+    translationKey: 'projects.loadSet',
+    techTags: [
+      'React',
+      'TypeScript',
+      'Vite',
+      'Capacitor',
+      'Java',
+      'Spring Boot',
+      'API REST',
+    ],
+    links: {
+      store: 'https://play.google.com/store/apps/details?id=com.loadset.app',
+      web: 'https://loadset.app',
+    },
+    badgeKey: 'projects.badges.googlePlay',
+    featured: true,
+  },
+  {
     id: 'statusTimer',
     translationKey: 'projects.statusTimer',
     techTags: [
@@ -129,6 +148,16 @@ function Projects() {
                     className={styles.btnProjectLink}
                   >
                     {t('projects.viewCode')}
+                  </a>
+                )}
+                {links.store && (
+                  <a
+                    href={links.store}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={styles.btnProjectLink}
+                  >
+                    {t('projects.viewStore')}
                   </a>
                 )}
                 {links.web && (
