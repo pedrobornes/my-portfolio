@@ -1,8 +1,26 @@
 import { Trans, useTranslation } from 'react-i18next'
 import RevealSection from '../RevealSection/RevealSection'
+import ScreenshotGallery from '../ScreenshotGallery/ScreenshotGallery'
 import styles from './Projects.module.css'
 
 const bold = <strong />
+
+const SCREENSHOTS_PATH = `${import.meta.env.BASE_URL}img/loadset/`
+
+const LOADSET_SCREENSHOTS = [
+  {
+    src: `${SCREENSHOTS_PATH}loadset-1-inicio.webp`,
+    altKey: 'projects.loadSet.gallery.home',
+  },
+  {
+    src: `${SCREENSHOTS_PATH}loadset-2-entreno.webp`,
+    altKey: 'projects.loadSet.gallery.workout',
+  },
+  {
+    src: `${SCREENSHOTS_PATH}loadset-3-rutinas.webp`,
+    altKey: 'projects.loadSet.gallery.routines',
+  },
+]
 
 const PROJECTS = [
   {
@@ -21,6 +39,7 @@ const PROJECTS = [
       store: 'https://play.google.com/store/apps/details?id=com.loadset.app',
     },
     badgeKey: 'projects.badges.googlePlay',
+    screenshots: LOADSET_SCREENSHOTS,
     featured: true,
   },
   {
@@ -91,7 +110,7 @@ function Projects() {
         </div>
 
         <div className={styles.projectsGrid}>
-          {PROJECTS.map(({ id, translationKey, techTags, links, teamLink, badgeKey, featured }) => (
+          {PROJECTS.map(({ id, translationKey, techTags, links, teamLink, badgeKey, screenshots, featured }) => (
             <article
               key={id}
               className={`${styles.projectCard}${featured ? ` ${styles.projectCardFeatured}` : ''}`}
@@ -131,6 +150,14 @@ function Projects() {
                   />
                 )}
               </p>
+              {screenshots && (
+                <ScreenshotGallery
+                  images={screenshots}
+                  label={t('projects.gallery.label', {
+                    project: t(`${translationKey}.title`),
+                  })}
+                />
+              )}
               <div className={styles.projectTechTags}>
                 {techTags.map((tag) => (
                   <span key={tag} className={styles.techTag}>

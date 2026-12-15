@@ -49,10 +49,20 @@
       "googlePlay": "Disponible en Google Play",
       "productionArchived": "Desplegado en producción (Archivado)"
     },
+    "gallery": {
+      "label": "Capturas de {{project}}",
+      "enlarge": "Ampliar",
+      "close": "Cerrar imagen"
+    },
     "loadSet": {
       "title": "LoadSet",
       "description": "App Android para crear rutinas de gimnasio y registrar entrenamientos (series, repeticiones y RIR por serie). Incluye historial, récords personales, gráficas de progreso, peso corporal, logros y un catálogo de unos 411 ejercicios con vídeo e imagen. También perfiles, amigos y copia de rutinas públicas de otros usuarios. Disponible en español e inglés. Frontend en <bold>React, TypeScript y Vite</bold>, empaquetado con <bold>Capacitor</bold>. Backend en <bold>Java (Spring Boot)</bold> con API REST y JPA/Hibernate. Autenticación con JWT y refresh token, Google Sign-In y verificación por email. Vídeos e imágenes en Cloudflare R2 con dominio propio; backend en Railway y web en Cloudflare Pages.",
-      "teamNote": "<bold>Proyecto personal</bold>: publicada en Google Play (solo Android) desde noviembre de 2026. Migración de los medios a un dominio propio en R2 para evitar bloqueos de IPs de Cloudflare durante partidos de LaLiga, con versionado de la API por cabecera de cliente para no romper versiones antiguas. Refresh token revocable para que la sesión no se cierre al volver a la app a mitad del entreno."
+      "teamNote": "<bold>Proyecto personal</bold>: publicada en Google Play (solo Android) desde noviembre de 2026. Migración de los medios a un dominio propio en R2 para evitar bloqueos de IPs de Cloudflare durante partidos de LaLiga, con versionado de la API por cabecera de cliente para no romper versiones antiguas. Refresh token revocable para que la sesión no se cierre al volver a la app a mitad del entreno.",
+      "gallery": {
+        "home": "LoadSet: pantalla de inicio con el resumen semanal",
+        "workout": "LoadSet: entrenamiento en curso con kg, repeticiones y RIR",
+        "routines": "LoadSet: rutinas de la semana"
+      }
     },
     "statusTimer": {
       "title": "StatusTimer",
