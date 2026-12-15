@@ -19,7 +19,6 @@ const PROJECTS = [
     ],
     links: {
       store: 'https://play.google.com/store/apps/details?id=com.loadset.app',
-      web: 'https://loadset.app',
     },
     badgeKey: 'projects.badges.googlePlay',
     featured: true,
