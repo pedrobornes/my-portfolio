@@ -49,10 +49,20 @@
       "googlePlay": "Available on Google Play",
       "productionArchived": "Deployed to production (Archived)"
     },
+    "gallery": {
+      "label": "{{project}} screenshots",
+      "enlarge": "Enlarge",
+      "close": "Close image"
+    },
     "loadSet": {
       "title": "LoadSet",
       "description": "Android app to build gym routines and log workouts (sets, reps and RIR per set). Includes history, personal records, progress charts, body weight, achievements and a catalog of about 411 exercises with video and image. Also profiles, friends and copying public routines from other users. Available in Spanish and English. Frontend in <bold>React, TypeScript and Vite</bold>, packaged with <bold>Capacitor</bold>. Backend in <bold>Java (Spring Boot)</bold> with a REST API and JPA/Hibernate. Auth with JWT and refresh token, Google Sign-In and email verification. Videos and images on Cloudflare R2 with a custom domain; backend on Railway and web on Cloudflare Pages.",
-      "teamNote": "<bold>Personal project</bold>: published on Google Play (Android only) since November 2026. Media migration to a custom domain on R2 to avoid Cloudflare IP blocks during LaLiga matches, with API versioning via a client header so older app versions keep working. Revocable refresh token so the session does not drop when returning to the app mid-workout."
+      "teamNote": "<bold>Personal project</bold>: published on Google Play (Android only) since November 2026. Media migration to a custom domain on R2 to avoid Cloudflare IP blocks during LaLiga matches, with API versioning via a client header so older app versions keep working. Revocable refresh token so the session does not drop when returning to the app mid-workout.",
+      "gallery": {
+        "home": "LoadSet: home screen with the weekly summary",
+        "workout": "LoadSet: workout in progress with kg, reps and RIR",
+        "routines": "LoadSet: weekly routines"
+      }
     },
     "statusTimer": {
       "title": "StatusTimer",

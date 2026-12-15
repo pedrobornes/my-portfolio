@@ -1,0 +1,128 @@
+.gallery {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  gap: var(--spacing-base);
+  margin-block: var(--spacing-base);
+  padding: var(--spacing-xs) var(--spacing-xs) var(--spacing-md);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--spacing-xs);
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-color) transparent;
+}
+
+.item {
+  flex: 0 0 auto;
+  width: min(14rem, 72%);
+  padding: 0;
+  background: none;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  cursor: zoom-in;
+  scroll-snap-align: start;
+  box-shadow: 0 10px 25px -8px var(--shadow-black-50);
+  transition: transform var(--transition-base), border-color var(--transition-base);
+}
+
+.item:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-alpha-50);
+}
+
+.item:focus-visible {
+  outline: var(--border-width-thick) solid var(--accent-color);
+  outline-offset: 3px;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 540 / 1059;
+  object-fit: cover;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xl) var(--spacing-base);
+  background-color: var(--surface-bg-alpha-95);
+  backdrop-filter: blur(var(--blur-modal));
+  cursor: zoom-out;
+}
+
+.lightboxImage {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: var(--radius-xl);
+  border: var(--border-width) solid var(--border-color);
+  box-shadow: var(--shadow-modal-content);
+  cursor: default;
+  animation: var(--animation-zoom-in);
+}
+
+.lightboxClose {
+  position: absolute;
+  top: var(--spacing-base);
+  right: var(--spacing-base);
+  width: 2.75rem;
+  height: 2.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--text-main);
+  background-color: var(--card-bg);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: border-color var(--transition-base), color var(--transition-base);
+}
+
+.lightboxClose:hover,
+.lightboxClose:focus-visible {
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.lightboxClose:focus-visible {
+  outline: var(--border-width-thick) solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+  .gallery {
+    gap: var(--spacing-xl);
+  }
+
+  .item {
+    width: 14rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .item,
+  .lightboxImage {
+    transition: none;
+    animation: none;
+  }
+
+  .item:hover {
+    transform: none;
+  }
+}
